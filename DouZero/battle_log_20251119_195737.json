@@ -1,0 +1,32 @@
+{
+  "total_games": 100,
+  "ai_as_landlord": {
+    "wins": 38,
+    "losses": 12,
+    "total": 50
+  },
+  "ai_as_farmer": {
+    "wins": 22,
+    "losses": 28,
+    "total": 50
+  },
+  "game_logs": [
+    {
+      "game_id": 1,
+      "ai_position": "farmer",
+      "random_position": "landlord",
+      "moves": [
+        {
+          "move": 1,
+          "player": "landlord",
+          "strategy": "随机策略",
+          "decision_value": "-",
+          "action_idx": 3,
+          "total_actions": 64
+        },
+        {
+          "move": 2,
+          "player": "farmer",
+          "strategy": "AI决策",
+          "decision_value": "-0.1109",
+          "action_idx": 
