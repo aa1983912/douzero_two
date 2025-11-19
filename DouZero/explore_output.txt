@@ -1,6 +1,0 @@
-✓ 初始化成功
-infoset: None
-objective: train
-players: {'landlord': <douzero.env.env.DummyAgent object at 0x716e1e3fb0e0>, 'landlord_up': <douzero.env.env.DummyAgent object at 0x716e1dd4a350>, 'landlord_down': <douzero.env.env.DummyAgent object at 0x716e1dd4a990>}
-reset: (method)
-step: (method)
